@@ -24,7 +24,7 @@ its 95th (darkest).
 
 ## The recording
 
-99 units, none dropped, 1,941,025 spikes, 45 minutes. There is no video on this site.
+99 units, none dropped, 1,941,025 spikes, 45 minutes. The video of the recording is shown above the lanes (1278 x 480, 62.5 frames a second, 81 MB; its time is the recording's time).
 
 ## What is here
 
@@ -34,6 +34,7 @@ its 95th (darkest).
   `visond_player.js`, edits to `viewer.js` and `traces.js`). That repository has no license file.
 - `data/`: the session, in the viewer's file format (spike times, one row per unit) and `player.json` (the blink and
   gaze-shift times, the instruments, the pitches).
+- `video/`: the video of the recording, shown above the lanes; its time is the recording's time.
 - `soundfont/`: **FluidR3_GM** by Frank Wen, MIT license (`soundfont/FluidR3_GM-copyright.txt`).
   The file is stored in 4 parts because GitHub refuses files over 100 MB. The page joins
   them and checks the length and the SHA-256 (`74594e8f4250680adf590507a306655a299935343583256f3b722c48a1bc1cb0`) before using it.
